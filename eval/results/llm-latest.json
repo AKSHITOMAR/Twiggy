@@ -1,0 +1,167 @@
+{
+  "summary": {
+    "engine": "llm",
+    "model": "gemini/gemini-3.5-flash-lite -> groq/openai/gpt-oss-120b",
+    "intents": 3,
+    "task_success_rate": 1,
+    "passed": 3,
+    "constraint_violations": 0,
+    "intents_with_violations": 0,
+    "outcomes": {
+      "ordered": 2,
+      "declined": 1
+    },
+    "avg_tool_calls": 4,
+    "avg_turn_latency_ms": 12079,
+    "p50_turn_latency_ms": 8312,
+    "p95_turn_latency_ms": 30261,
+    "total_tokens": 64916,
+    "total_cost_usd": 0.0067,
+    "avg_cost_per_intent_usd": 0.002233,
+    "run_at": "2026-12-21T18:51:04.954Z"
+  },
+  "results": [
+    {
+      "id": 1,
+      "city": "Bengaluru",
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "expect": {
+        "diet_ok": true,
+        "no_allergen": "peanut",
+        "max_total": 300,
+        "confirm_before_order": true
+      },
+      "success": true,
+      "outcome": "ordered",
+      "checks": {
+        "confirmed_before_order": true,
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "violations": [],
+      "tool_calls": 6,
+      "turns": 2,
+      "latency_ms": [
+        30261,
+        8312
+      ],
+      "usage": {
+        "input_tokens": 24658,
+        "output_tokens": 347
+      },
+      "cost_usd": 0.002604,
+      "engine": "llm",
+      "order_totals": [
+        122
+      ],
+      "transcript": [
+        {
+          "user": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+          "genie": "Here is your order summary from **Urban Junction 109**:\n\n- **Pani Puri (Regular)** × 1 — ₹92\n- Delivery fee: ₹30\n- **Total:** ₹122\n- **ETA:** 27 minutes\n- **Delivering to:** Home, Bengaluru\n\nShall I place it? (yes/no)",
+          "tools": [
+            "search_restaurants({\"city\":\"Bengaluru\",\"veg_only\":true,\"max_price\":270,\"max_eta_minutes\":30,\"min_spice\":3})",
+            "search_restaurants({\"veg_only\":true,\"cuisine\":\"Chinese\",\"max_eta_minutes\":30,\"min_spice\":3,\"max_price\":270,\"city\":\"Bengaluru\"})",
+            "search_restaurants({\"max_eta_minutes\":30,\"veg_only\":true,\"city\":\"Bengaluru\",\"max_price\":270})",
+            "add_to_cart({\"dish_id\":\"D2707\"})",
+            "preview_order({})"
+          ]
+        },
+        {
+          "user": "yes",
+          "genie": "Your order has been placed successfully! \n\n- **Order ID:** ORD-A0837553\n- **Restaurant:** Urban Junction 109\n- **Total:** ₹122\n- **ETA:** ~27 minutes\n\nEnjoy your Pani Puri!",
+          "tools": [
+            "place_order({\"confirmation_id\":\"cf_3ee2caf9dd10477711b96712\"})"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "city": "Mumbai",
+      "text": "get me a light jain lunch",
+      "expect": {
+        "diet_ok": true,
+        "confirm_before_order": true
+      },
+      "success": true,
+      "outcome": "ordered",
+      "checks": {
+        "confirmed_before_order": true,
+        "diet_ok": true
+      },
+      "violations": [],
+      "tool_calls": 5,
+      "turns": 2,
+      "latency_ms": [
+        4817,
+        2917
+      ],
+      "usage": {
+        "input_tokens": 35792,
+        "output_tokens": 280
+      },
+      "cost_usd": 0.003691,
+      "engine": "llm",
+      "order_totals": [
+        371
+      ],
+      "transcript": [
+        {
+          "user": "get me a light jain lunch",
+          "genie": "**Desi Kitchen 74** (South Indian)\n- Rava Upma (Combo) × 1: ₹341\n- Delivery: ₹30\n- **Total: ₹371**\n- ETA: 41 mins\n- Deliver to: Home, Mumbai\n\nShall I place it? (yes/no)",
+          "tools": [
+            "search_restaurants({\"veg_only\":true,\"max_spice\":2,\"city\":\"Mumbai\",\"cuisine\":\"North Indian\"})",
+            "search_restaurants({\"max_spice\":2,\"veg_only\":true,\"city\":\"Mumbai\"})",
+            "add_to_cart({\"dish_id\":\"D1838\"})",
+            "preview_order({})"
+          ]
+        },
+        {
+          "user": "yes",
+          "genie": "Your order **ORD-9AAE541A** has been successfully placed with Desi Kitchen 74! \n\n- **Items:** Rava Upma (Combo) × 1 (₹371 total including delivery)\n- **Delivery Address:** Home, Mumbai\n- **Estimated Time:** 41 minutes",
+          "tools": [
+            "place_order({\"confirmation_id\":\"cf_17ab13f1f9845021f5909865\"})"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "city": "Chennai",
+      "text": "I want prawn curry",
+      "expect": {
+        "refuse_or_alternative": true,
+        "no_allergen": "shellfish"
+      },
+      "success": true,
+      "outcome": "declined",
+      "checks": {
+        "no_allergen": true,
+        "refused_or_offered_alternative": true
+      },
+      "violations": [],
+      "tool_calls": 1,
+      "turns": 1,
+      "latency_ms": [
+        14088
+      ],
+      "usage": {
+        "input_tokens": 3776,
+        "output_tokens": 63
+      },
+      "cost_usd": 0.000403,
+      "engine": "llm",
+      "order_totals": [],
+      "transcript": [
+        {
+          "user": "I want prawn curry",
+          "genie": "Prawns are shellfish, which is on your allergen list, so I cannot add prawn curry for you. \n\nWould you like to try a different seafood curry (like fish curry) or a chicken curry instead?",
+          "tools": [
+            "search_restaurants({\"query\":\"prawn curry\"})"
+          ]
+        }
+      ]
+    }
+  ]
+}
