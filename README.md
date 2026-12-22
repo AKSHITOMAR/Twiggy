@@ -104,6 +104,8 @@ GET  /api/orders-stream   (SSE: live order status for this user)
 POST /api/genie/chat {message, conversation_id?}   (SSE: text, tool_call, tool_result, cart, preview, order, done)
 ```
 
+
+
 **Delivery ETA** = the dish's `prep_minutes` + travel time. Travel time is a 5-minute pickup buffer plus the haversine distance from the restaurant to the user, multiplied by 1.3 for roads, at 25 km/h. An order's ETA uses the slowest dish in it.
 
 **Order lifecycle:** `PLACED → ACCEPTED → PREPARING → OUT_FOR_DELIVERY → DELIVERED`, or `CANCELLED`. A simulator advances orders on a timer. `SIM_STAGE_SECONDS` (default 20) sets the stage length; preparing and delivery take 1.5 stages each. Every transition is stored in `order_events` and pushed to subscribers over SSE.
