@@ -19,7 +19,8 @@ const num = (v, d) => (v === undefined || v === '' ? d : Number(v));
 export const config = {
   root,
   port: num(env.PORT, 3000),
-  dbPath: env.DB_PATH || path.join(root, 'data', 'twiggy.db'),
+  // Vercel's deploy folder is read-only; /tmp is the only writable place there.
+  dbPath: env.DB_PATH || (env.VERCEL ? '/tmp/twiggy.db' : path.join(root, 'data', 'twiggy.db')),
   datasetDir: env.DATASET_DIR || path.join(root, 'twiggy_genie_v1'),
   publicUrl: env.PUBLIC_URL || '',
 

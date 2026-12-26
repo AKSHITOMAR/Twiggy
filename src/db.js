@@ -3,6 +3,9 @@ import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { config } from './config.js';
 import { sanitizeDescription } from './commerce/guardrails.js';
+// Imported (not only read from disk) so serverless bundlers such as Vercel's include the dataset.
+import bundledRestaurants from '../twiggy_genie_v1/restaurants.json' with { type: 'json' };
+import bundledDishes from '../twiggy_genie_v1/dishes.json' with { type: 'json' };
 
 let db;
 
@@ -120,8 +123,9 @@ export function getDb() {
 export function seedIfEmpty(database, { force = false } = {}) {
   const { n } = database.prepare('SELECT COUNT(*) AS n FROM restaurants').get();
   if (n > 0 && !force) return false;
-  const restaurants = JSON.parse(fs.readFileSync(path.join(config.datasetDir, 'restaurants.json'), 'utf8'));
-  const dishes = JSON.parse(fs.readFileSync(path.join(config.datasetDir, 'dishes.json'), 'utf8'));
+  const fromDisk = (name) => JSON.parse(fs.readFileSync(path.join(config.datasetDir, name), 'utf8'));
+  const restaurants = process.env.DATASET_DIR ? fromDisk('restaurants.json') : bundledRestaurants;
+  const dishes = process.env.DATASET_DIR ? fromDisk('dishes.json') : bundledDishes;
   database.exec('BEGIN');
   try {
     if (force) database.exec('DELETE FROM dishes; DELETE FROM restaurants;');

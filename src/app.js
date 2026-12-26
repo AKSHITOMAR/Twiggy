@@ -5,6 +5,8 @@ import { getDb } from './db.js';
 import { apiRouter } from './routes/api.js';
 import { genieRouter } from './genie/routes.js';
 import { mountMcp } from './mcp/server.js';
+import { ensureDemoUsers } from './auth.js';
+import { startSimulator, advanceOrders } from './commerce/service.js';
 
 export function createApp() {
   getDb();
@@ -30,3 +32,17 @@ export function createApp() {
   return app;
 }
 
+// Serverless entry point (Vercel loads this file and calls its default export
+// per request). Local runs and Docker use src/index.js instead, which calls
+// createApp() and app.listen() directly, so this is never used there.
+let serverlessApp;
+export default function handler(req, res) {
+  if (!serverlessApp) {
+    serverlessApp = createApp();
+    if (process.env.DEMO_USERS !== '0') ensureDemoUsers();
+    startSimulator();
+  }
+  // A paused instance runs no timers, so move any due orders along on each request.
+  try { advanceOrders(); } catch (e) { console.error('[simulator]', e); }
+  return serverlessApp(req, res);
+}
