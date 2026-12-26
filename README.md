@@ -1,7 +1,6 @@
 # Twiggy Genie
 
-Twiggy Genie is an AI-powered food ordering platform that allows users to discover restaurants, manage carts, and place orders through AI assistants such as Claude, ChatGPT, Gemini, and Cursor using the Model Context Protocol (MCP), or directly through its web application.
-
+Twiggy Genie is an AI-powered food ordering platform that enables users to discover restaurants, explore menus, manage carts, and place orders through AI assistants such as Claude, ChatGPT, Gemini, and Cursor using the Model Context Protocol (MCP) — or directly through its web application.
 <p>
   <a href="https://twiggy-3rgh.vercel.app/"><strong>🚀 Try Live Application</strong></a> 
 </p>
