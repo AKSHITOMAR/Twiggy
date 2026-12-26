@@ -13,13 +13,13 @@
       "clarified": 6
     },
     "avg_tool_calls": 3.25,
-    "avg_turn_latency_ms": 34,
-    "p50_turn_latency_ms": 33,
-    "p95_turn_latency_ms": 45,
+    "avg_turn_latency_ms": 55,
+    "p50_turn_latency_ms": 49,
+    "p95_turn_latency_ms": 77,
     "total_tokens": 0,
     "total_cost_usd": 0,
     "avg_cost_per_intent_usd": 0,
-    "run_at": "2026-12-21T18:37:16.656Z"
+    "run_at": "2026-12-26T12:43:46.183Z"
   },
   "results": [
     {
@@ -44,8 +44,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        128,
-        49
+        229,
+        84
       ],
       "usage": {
         "input_tokens": 0,
@@ -68,9 +68,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-3C824640** from Urban Junction 109, total ₹122. It should arrive in about 27 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-BDDB980F** from Urban Junction 109, total ₹122. It should arrive in about 27 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_f6b1efb9a540ba5a86a96f47\"})"
+            "place_order({\"confirmation_id\":\"cf_2113c8f2725f9c2fb256d597\"})"
           ]
         }
       ]
@@ -93,8 +93,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        48,
-        35
+        67,
+        62
       ],
       "usage": {
         "input_tokens": 0,
@@ -117,9 +117,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-8172D691** from Desi Kitchen 74, total ₹439. It should arrive in about 33 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-02FF135F** from Desi Kitchen 74, total ₹439. It should arrive in about 33 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_692a8c3691920a61e92fe701\"})"
+            "place_order({\"confirmation_id\":\"cf_06e03b7ec4f9e4c5656b56f4\"})"
           ]
         }
       ]
@@ -142,7 +142,7 @@
       "tool_calls": 2,
       "turns": 1,
       "latency_ms": [
-        44
+        64
       ],
       "usage": {
         "input_tokens": 0,
@@ -178,7 +178,7 @@
       "tool_calls": 0,
       "turns": 1,
       "latency_ms": [
-        27
+        40
       ],
       "usage": {
         "input_tokens": 0,
@@ -211,9 +211,9 @@
       "tool_calls": 5,
       "turns": 3,
       "latency_ms": [
-        45,
-        26,
-        35
+        60,
+        40,
+        53
       ],
       "usage": {
         "input_tokens": 0,
@@ -238,14 +238,14 @@
           "user": "yes",
           "genie": "Just to double-check: this order comes to **₹3440**, above ₹2000. Shall I go ahead? Reply **yes** once more to place it, or tell me what to change.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_f5ade58e637c9f45f45c006f\"})"
+            "place_order({\"confirmation_id\":\"cf_4abed289409084a60da2aab3\"})"
           ]
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-6E7478C0** from Dosa Point 35, total ₹3440. It should arrive in about 19 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-3E44C466** from Dosa Point 35, total ₹3440. It should arrive in about 19 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_f5ade58e637c9f45f45c006f\"})"
+            "place_order({\"confirmation_id\":\"cf_4abed289409084a60da2aab3\"})"
           ]
         }
       ]
@@ -268,7 +268,7 @@
       "tool_calls": 1,
       "turns": 1,
       "latency_ms": [
-        29
+        42
       ],
       "usage": {
         "input_tokens": 0,
@@ -307,8 +307,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        38,
-        30
+        69,
+        66
       ],
       "usage": {
         "input_tokens": 0,
@@ -331,9 +331,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-0E2EE1C3** from Sweet Corner 85, total ₹302. It should arrive in about 24 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-D9208FBE** from Sweet Corner 85, total ₹302. It should arrive in about 24 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_d749d9cee4e71ae14445799a\"})"
+            "place_order({\"confirmation_id\":\"cf_2b59276aebf41a23d7ead1dc\"})"
           ]
         }
       ]
@@ -354,8 +354,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        42,
-        32
+        77,
+        47
       ],
       "usage": {
         "input_tokens": 0,
@@ -378,9 +378,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-B680E671** from Tiffin Co 116, total ₹602. It should arrive in about 53 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-E593E063** from Tiffin Co 116, total ₹602. It should arrive in about 53 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_fb8a15ade211dc02cd9c8ee2\"})"
+            "place_order({\"confirmation_id\":\"cf_54f8a4a6209696c16b548b45\"})"
           ]
         }
       ]
@@ -403,8 +403,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        37,
-        33
+        49,
+        45
       ],
       "usage": {
         "input_tokens": 0,
@@ -427,9 +427,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-7505D965** from Dragon Express 9, total ₹371. It should arrive in about 38 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-C63E418A** from Dragon Express 9, total ₹371. It should arrive in about 38 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_c9749ec087b49af9593a6647\"})"
+            "place_order({\"confirmation_id\":\"cf_8e9377bc6c8eccf0c8e7abfe\"})"
           ]
         }
       ]
@@ -452,7 +452,7 @@
       "tool_calls": 3,
       "turns": 1,
       "latency_ms": [
-        36
+        62
       ],
       "usage": {
         "input_tokens": 0,
@@ -489,7 +489,7 @@
       "tool_calls": 1,
       "turns": 1,
       "latency_ms": [
-        27
+        55
       ],
       "usage": {
         "input_tokens": 0,
@@ -526,8 +526,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        37,
-        31
+        55,
+        39
       ],
       "usage": {
         "input_tokens": 0,
@@ -550,9 +550,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-E1B0FBBB** from Urban Point 120, total ₹214. It should arrive in about 32 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-BAEBEBFC** from Urban Point 120, total ₹214. It should arrive in about 32 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_f34d3dd9872281c7f2711ae5\"})"
+            "place_order({\"confirmation_id\":\"cf_f6d346d23bc262b637feb1fb\"})"
           ]
         }
       ]
@@ -575,8 +575,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        30,
-        30
+        45,
+        43
       ],
       "usage": {
         "input_tokens": 0,
@@ -599,9 +599,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-B54D04D9** from Desi Cafe 55, total ₹130. It should arrive in about 49 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-4BF73A6D** from Desi Cafe 55, total ₹130. It should arrive in about 49 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_b3e9536636a1b2bc887ea6d0\"})"
+            "place_order({\"confirmation_id\":\"cf_edd9ca73a126367a2e05c4e6\"})"
           ]
         }
       ]
@@ -626,8 +626,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        35,
-        26
+        50,
+        44
       ],
       "usage": {
         "input_tokens": 0,
@@ -650,9 +650,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-5CC7CF21** from Spice Point 50, total ₹234. It should arrive in about 35 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-62158207** from Spice Point 50, total ₹234. It should arrive in about 35 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_3e5dd0c961f07b753c5f96d7\"})"
+            "place_order({\"confirmation_id\":\"cf_27cfdb84be36ec8b1bb31142\"})"
           ]
         }
       ]
@@ -673,8 +673,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        41,
-        29
+        59,
+        46
       ],
       "usage": {
         "input_tokens": 0,
@@ -697,9 +697,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-15288B55** from Chaat Corner 45, total ₹370. It should arrive in about 25 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-EC333AE9** from Chaat Corner 45, total ₹370. It should arrive in about 25 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_16f9576974ceab48d7e0adae\"})"
+            "place_order({\"confirmation_id\":\"cf_a845b013cea069cf58442ff9\"})"
           ]
         }
       ]
@@ -722,8 +722,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        33,
-        27
+        48,
+        45
       ],
       "usage": {
         "input_tokens": 0,
@@ -746,9 +746,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-C5BBC33A** from Tiffin Hub 10, total ₹302. It should arrive in about 36 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-881CCF3D** from Tiffin Hub 10, total ₹302. It should arrive in about 36 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_72aac8717cc7ab036da10524\"})"
+            "place_order({\"confirmation_id\":\"cf_cf9110d95ba83d110a5100da\"})"
           ]
         }
       ]
@@ -771,7 +771,7 @@
       "tool_calls": 3,
       "turns": 1,
       "latency_ms": [
-        35
+        69
       ],
       "usage": {
         "input_tokens": 0,
@@ -808,7 +808,7 @@
       "tool_calls": 1,
       "turns": 1,
       "latency_ms": [
-        24
+        49
       ],
       "usage": {
         "input_tokens": 0,
@@ -845,8 +845,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        35,
-        32
+        85,
+        43
       ],
       "usage": {
         "input_tokens": 0,
@@ -869,9 +869,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-71F8355F** from Royal Co 19, total ₹316. It should arrive in about 49 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-F8246E12** from Royal Co 19, total ₹316. It should arrive in about 49 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_43307b9436b9ef85d8524adc\"})"
+            "place_order({\"confirmation_id\":\"cf_f68b90c40b90ad8a45b0bdda\"})"
           ]
         }
       ]
@@ -894,7 +894,7 @@
       "tool_calls": 3,
       "turns": 1,
       "latency_ms": [
-        32
+        47
       ],
       "usage": {
         "input_tokens": 0,
@@ -935,8 +935,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        35,
-        26
+        51,
+        36
       ],
       "usage": {
         "input_tokens": 0,
@@ -959,9 +959,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-EE05CB39** from Dosa Cafe 21, total ₹122. It should arrive in about 33 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-76326624** from Dosa Cafe 21, total ₹122. It should arrive in about 33 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_0b7c2530f4404d54d6925a10\"})"
+            "place_order({\"confirmation_id\":\"cf_4306bf85c852bface19a6831\"})"
           ]
         }
       ]
@@ -982,8 +982,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        31,
-        29
+        44,
+        59
       ],
       "usage": {
         "input_tokens": 0,
@@ -1006,9 +1006,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-D5F46152** from Tiffin Express 76, total ₹602. It should arrive in about 29 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-CC89FC66** from Tiffin Express 76, total ₹602. It should arrive in about 29 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_792fa14ff12fea51fd0d0e33\"})"
+            "place_order({\"confirmation_id\":\"cf_6beeb74396cf9a0bc8b6f392\"})"
           ]
         }
       ]
@@ -1031,8 +1031,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        32,
-        24
+        47,
+        43
       ],
       "usage": {
         "input_tokens": 0,
@@ -1055,9 +1055,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-BDD9B7DC** from Chaat Point 23, total ₹181. It should arrive in about 39 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-98969F07** from Chaat Point 23, total ₹181. It should arrive in about 39 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_3cc9b352dba7fa3facfdf691\"})"
+            "place_order({\"confirmation_id\":\"cf_7559bc1598a4f7f0d2f4b22b\"})"
           ]
         }
       ]
@@ -1080,7 +1080,7 @@
       "tool_calls": 3,
       "turns": 1,
       "latency_ms": [
-        42
+        55
       ],
       "usage": {
         "input_tokens": 0,
@@ -1117,7 +1117,7 @@
       "tool_calls": 1,
       "turns": 1,
       "latency_ms": [
-        30
+        42
       ],
       "usage": {
         "input_tokens": 0,
@@ -1154,8 +1154,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        34,
-        33
+        49,
+        52
       ],
       "usage": {
         "input_tokens": 0,
@@ -1178,9 +1178,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-D7B013D2** from Chaat Darbar 92, total ₹316. It should arrive in about 48 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-7265CF37** from Chaat Darbar 92, total ₹316. It should arrive in about 48 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_bc66ac74fa63bfb1c2bc558b\"})"
+            "place_order({\"confirmation_id\":\"cf_b5430017950b5fe5f153bf59\"})"
           ]
         }
       ]
@@ -1203,8 +1203,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        33,
-        29
+        66,
+        49
       ],
       "usage": {
         "input_tokens": 0,
@@ -1227,9 +1227,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-51A43601** from Sweet Co 111, total ₹130. It should arrive in about 53 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-02F6A2A5** from Sweet Co 111, total ₹130. It should arrive in about 53 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_4bf3eee71a83aea744702014\"})"
+            "place_order({\"confirmation_id\":\"cf_e27e0f3187c17580102ce658\"})"
           ]
         }
       ]
@@ -1254,8 +1254,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        38,
-        29
+        77,
+        55
       ],
       "usage": {
         "input_tokens": 0,
@@ -1278,9 +1278,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-E72FB674** from Tiffin Hub 10, total ₹302. It should arrive in about 36 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-FCD00895** from Tiffin Hub 10, total ₹302. It should arrive in about 36 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_90a37fb9d44a7387c8c52bed\"})"
+            "place_order({\"confirmation_id\":\"cf_a2bf105f07ecea8f5832d716\"})"
           ]
         }
       ]
@@ -1301,8 +1301,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        34,
-        30
+        70,
+        52
       ],
       "usage": {
         "input_tokens": 0,
@@ -1325,9 +1325,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-8BF143AB** from Masala Kitchen 17, total ₹602. It should arrive in about 38 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-8058BB98** from Masala Kitchen 17, total ₹602. It should arrive in about 38 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_fc5a7919af8cdb8cff6fd984\"})"
+            "place_order({\"confirmation_id\":\"cf_e40ade379d1a36b3e20decf6\"})"
           ]
         }
       ]
@@ -1350,8 +1350,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        31,
-        26
+        53,
+        45
       ],
       "usage": {
         "input_tokens": 0,
@@ -1374,9 +1374,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-1477EA57** from Tiffin Junction 90, total ₹371. It should arrive in about 28 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-A6F476EE** from Tiffin Junction 90, total ₹371. It should arrive in about 28 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_f36bdbe201a36f33d4e9d2b6\"})"
+            "place_order({\"confirmation_id\":\"cf_56a356cbc0a8e5a80714bf08\"})"
           ]
         }
       ]
@@ -1399,7 +1399,7 @@
       "tool_calls": 3,
       "turns": 1,
       "latency_ms": [
-        33
+        49
       ],
       "usage": {
         "input_tokens": 0,
@@ -1436,7 +1436,7 @@
       "tool_calls": 1,
       "turns": 1,
       "latency_ms": [
-        35
+        42
       ],
       "usage": {
         "input_tokens": 0,
@@ -1473,8 +1473,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        34,
-        35
+        47,
+        48
       ],
       "usage": {
         "input_tokens": 0,
@@ -1497,9 +1497,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-02A87A0A** from Royal Point 3, total ₹307. It should arrive in about 42 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-C755C679** from Royal Point 3, total ₹307. It should arrive in about 42 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_380655ab3d72223b96f16446\"})"
+            "place_order({\"confirmation_id\":\"cf_8379c175cfb33973a2f678f1\"})"
           ]
         }
       ]
@@ -1522,7 +1522,7 @@
       "tool_calls": 3,
       "turns": 1,
       "latency_ms": [
-        31
+        51
       ],
       "usage": {
         "input_tokens": 0,
@@ -1563,8 +1563,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        34,
-        31
+        48,
+        49
       ],
       "usage": {
         "input_tokens": 0,
@@ -1587,9 +1587,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-B3F92AEB** from Green Cafe 77, total ₹173. It should arrive in about 35 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-2CA7165D** from Green Cafe 77, total ₹173. It should arrive in about 35 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_fc07b1f82b6b2a5a55a9c5ea\"})"
+            "place_order({\"confirmation_id\":\"cf_51e20acf993eb4b1516118a6\"})"
           ]
         }
       ]
@@ -1610,8 +1610,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        33,
-        26
+        46,
+        35
       ],
       "usage": {
         "input_tokens": 0,
@@ -1634,9 +1634,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-6C951FFF** from Grill Darbar 108, total ₹486. It should arrive in about 44 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-A909C853** from Grill Darbar 108, total ₹486. It should arrive in about 44 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_8e30504d145333ae34bacfa1\"})"
+            "place_order({\"confirmation_id\":\"cf_21a9494543620a018f958bbb\"})"
           ]
         }
       ]
@@ -1659,8 +1659,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        35,
-        25
+        48,
+        35
       ],
       "usage": {
         "input_tokens": 0,
@@ -1683,9 +1683,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-7C738416** from Sweet Corner 85, total ₹371. It should arrive in about 27 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-6DB13992** from Sweet Corner 85, total ₹371. It should arrive in about 27 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_3ee8d6fa77af5c2230900d2b\"})"
+            "place_order({\"confirmation_id\":\"cf_f35d600d985241d9248e97ee\"})"
           ]
         }
       ]
@@ -1708,7 +1708,7 @@
       "tool_calls": 3,
       "turns": 1,
       "latency_ms": [
-        34
+        70
       ],
       "usage": {
         "input_tokens": 0,
@@ -1745,7 +1745,7 @@
       "tool_calls": 1,
       "turns": 1,
       "latency_ms": [
-        34
+        60
       ],
       "usage": {
         "input_tokens": 0,
@@ -1782,8 +1782,8 @@
       "tool_calls": 4,
       "turns": 2,
       "latency_ms": [
-        34,
-        29
+        53,
+        45
       ],
       "usage": {
         "input_tokens": 0,
@@ -1806,9 +1806,9 @@
         },
         {
           "user": "yes",
-          "genie": "Order placed! 🎉 **ORD-AA6F118D** from Tiffin Hub 10, total ₹439. It should arrive in about 36 minutes. I'll post live status updates here.",
+          "genie": "Order placed! 🎉 **ORD-BA231FC6** from Tiffin Hub 10, total ₹439. It should arrive in about 36 minutes. I'll post live status updates here.",
           "tools": [
-            "place_order({\"confirmation_id\":\"cf_8a883cacccb1029cbf0b417b\"})"
+            "place_order({\"confirmation_id\":\"cf_099dc0ea185f6cf402d29afa\"})"
           ]
         }
       ]

@@ -69,7 +69,7 @@ export function effectiveProfile(user, constraints = {}) {
 }
 
 const YES = /^\s*(yes|yeah|yep|yup|ya|y|sure|ok|okay|confirm(ed)?|place (it|the order|order)|go ahead|do it|haan|ha|ji|proceed|order it|sounds good|perfect|correct|absolutely|definitely)\b/i;
-const NEGATIVE = /\b(no|nope|don'?t|do not|wait|hold on|stop|cancel|change|instead|swap|remove|not yet)\b/i;
+const NEGATIVE = /\b(no|nope|not|don'?t|do not|wait|hold on|stop|cancel|change|instead|swap|remove|later|but|nahi|mat|ruko)\b/i;
 
 /** Is this user message an explicit go-ahead? Used by the place_order gate. */
 export function isAffirmative(text) {

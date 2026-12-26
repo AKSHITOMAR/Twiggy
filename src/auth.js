@@ -166,3 +166,23 @@ export function requireUser(req, res, next) {
   req.token = bearerFrom(req);
   next();
 }
+
+// Demo accounts for reviewers (listed in the README). Created on startup if missing;
+// set DEMO_USERS=0 to skip. Passwords are hashed like any other account.
+export const DEMO_USERS = [
+  { email: 'asha@demo.twiggy.in', name: 'Asha (demo)', profile: { diet: 'veg', allergens: ['peanut'], city: 'Bengaluru', budget: 500, address: '12 MG Road, Indiranagar, Bengaluru' } },
+  { email: 'rohan@demo.twiggy.in', name: 'Rohan (demo)', profile: { diet: 'nonveg', allergens: ['shellfish'], city: 'Mumbai', budget: 800, address: '4 Hill Road, Bandra, Mumbai' } },
+  { email: 'meera@demo.twiggy.in', name: 'Meera (demo)', profile: { diet: 'jain', allergens: [], city: 'Delhi', budget: 400, address: '21 Lodhi Road, Delhi' } },
+];
+export const DEMO_PASSWORD = 'twiggy123';
+
+export function ensureDemoUsers() {
+  const db = getDb();
+  let created = 0;
+  for (const d of DEMO_USERS) {
+    if (db.prepare('SELECT 1 FROM users WHERE email = ?').get(d.email)) continue;
+    createUser({ email: d.email, password: DEMO_PASSWORD, name: d.name, profile: d.profile });
+    created++;
+  }
+  return created;
+}

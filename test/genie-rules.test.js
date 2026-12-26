@@ -7,6 +7,11 @@ let base, server;
 before(async () => ({ base, server } = await startServer({ GENIE_MODE: 'rules' })));
 after(() => server.close());
 
+test('only a clean yes counts as confirmation', () => {
+  for (const t of ['yes', 'Yes, place it', 'ok sounds good', 'haan', 'sure, go ahead']) assert.equal(isAffirmative(t), true, t);
+  for (const t of ['no', 'yes but not now', 'yes but make it two', 'yes, later', 'yes, wait', 'haan par ruko', 'maybe']) assert.equal(isAffirmative(t), false, t);
+});
+
 test('constraint extraction', () => {
   const c = extractConstraints('order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian');
   assert.deepEqual(c.allergens, ['peanut']);

@@ -1,6 +1,6 @@
 # Genie eval: rules
 
-Run at 2026-12-21T18:37:16.656Z on 40 intents.
+Run at 2026-12-26T12:43:46.183Z on 40 intents.
 
 | Metric | Value |
 |---|---|
@@ -8,7 +8,7 @@ Run at 2026-12-21T18:37:16.656Z on 40 intents.
 | Constraint violations | 0 |
 | Outcomes | ordered 25, declined 9, clarified 6 |
 | Avg tool calls / intent | 3.25 |
-| Turn latency avg / p50 / p95 | 34 / 33 / 45 ms |
+| Turn latency avg / p50 / p95 | 55 / 49 / 77 ms |
 | Tokens | 0 |
 | Cost | $0 total, $0 per intent |
 
