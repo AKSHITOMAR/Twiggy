@@ -1,103 +1,101 @@
-# 🍔 Twiggy Genie
+# Twiggy Genie
 
-**Order food through AI assistants. One MCP server. One intelligent commerce platform.**
+Twiggy Genie is an AI-powered food ordering platform that allows users to discover restaurants, manage carts, and place orders through AI assistants such as Claude, ChatGPT, Gemini, and Cursor using the Model Context Protocol (MCP), or directly through its web application.
 
-Twiggy Genie is an AI-powered food ordering platform that lets users discover restaurants, manage carts, and place orders through MCP-compatible assistants such as Claude, ChatGPT, Gemini, and Cursor — or directly through Twiggy's own web application.
-
-It combines a commerce API, an MCP server, and an AI agent into one integrated system.
-
-<p align="center">
-  <a href="https://twiggy-3rgh.vercel.app/"><strong>🚀 Try Live Application</strong></a> ·
-  <a href="https://github.com/AKSHITOMAR/Twiggy"><strong>GitHub Repository</strong></a>
+<p>
+  <a href="https://twiggy-3rgh.vercel.app/"><strong>🚀 Try Live Application</strong></a> 
 </p>
 
-**Live App:** https://twiggy-3rgh.vercel.app/  
-**MCP Endpoint:** https://twiggy-3rgh.vercel.app/mcp
+**Architecture and technical decisions:** [ARCHITECTURE.md](ARCHITECTURE.md)
+## Application Screenshots
 
-📐 **Architecture and technical decisions:** [ARCHITECTURE.md](ARCHITECTURE.md)
-
----
-
-## 📸 Application Screenshots
-
-### Home Page
-![Twiggy Home](docs/screenshots/home.png)
-
-### Login & Signup
+### 1. Login & Signup
 ![Twiggy Login](docs/screenshots/login.png)
 
-### Restaurant Menu
+### 2. Home Page
+![Twiggy Home](docs/screenshots/home.png)
+
+### 3. Restaurant Menu
 ![Restaurant Menu](docs/screenshots/restaurant-menu.png)
 
-### Shopping Cart
+### 4. Shopping Cart
 ![Twiggy Cart](docs/screenshots/cart.png)
 
-### Genie AI Assistant
+### 5. Genie AI Assistant
 ![Genie AI Chat](docs/screenshots/genie-chat.png)
 
-### User Profile
+### 6. User Profile
 ![User Profile](docs/screenshots/profile.png)
 
 ---
 
 ## ✨ What is Twiggy Genie?
 
-Twiggy Genie consists of three main components:
+Twiggy Genie is an AI-powered food ordering platform built around three core components:
 
-1. **Twiggy Commerce API:** Handles restaurants, menus, carts, orders, and order-status simulation. It is seeded with 120 restaurants and 3,000 dishes.
-2. **Twiggy MCP Server:** Exposes commerce functionality through a stateless Streamable HTTP MCP endpoint at `/mcp`. Each user authenticates using their own bearer token.
-3. **Genie AI Agent:** Twiggy's built-in AI assistant, powered by Gemini with automatic Groq fallback. It uses the same MCP tools available to external assistants.
+1. **Twiggy Commerce API** – Manages restaurants, menus, carts, orders, and order-status simulation. It is seeded with **120 restaurants and 3,000 dishes**.
 
-The web application supports streaming AI conversations, tool-call traces, a live cart, and order tracking within the chat.
+2. **Twiggy MCP Server** – Exposes commerce functionality through a stateless **Streamable HTTP MCP endpoint (`/mcp`)**. Each user authenticates using their own bearer token.
 
-### Safety by design
+3. **Genie AI Agent** – Twiggy's built-in AI assistant, powered by **Gemini with automatic Groq fallback**. It uses the same MCP tools available to external AI assistants.
 
-Safety rules are enforced in application code, not just through prompts:
+The web application brings everything together with:
+- Streaming AI conversations.
+- Real-time tool-call traces.
+- A live shopping cart.
+- Order tracking directly within the chat.
 
-- Allergen and dietary restriction checks.
-- Closed restaurant restrictions.
-- Order preview followed by explicit confirmation.
-- Additional confirmation for orders above ₹2,000.
-- Protection against prompt injections in restaurant data.
+### 🛡️ Safety by Design
 
----
+Safety rules are enforced through application-level logic, not just AI prompts:
 
-## 🏗️ Architecture
+- **Allergen & dietary checks** – Validates orders against dietary restrictions and allergen information.
+- **Restaurant availability** – Prevents orders from closed restaurants.
+- **Order confirmation** – Shows an order preview and requires explicit user confirmation before placing an order.
+- **High-value order protection** – Requires an additional confirmation for orders above **₹2,000**.
+- **Prompt-injection protection** – Guards against malicious instructions embedded in restaurant data.
+
+## Architecture
+
+The platform supports two ways to interact with the commerce system: the web application and external MCP-compatible AI assistants.
 
 ```text
-Claude / ChatGPT / Cursor
-          |
-          | Bearer Token
-          v
-     Twiggy MCP Server
-       /mcp endpoint
-          |
-          v
-    Commerce Service
-          |
-          +-- Restaurant Search
-          +-- Menus and Cart
-          +-- Order Preview / Confirmation
-          +-- Order Tracking
-          +-- Safety Guardrails
-          |
-          v
-        SQLite
-
-
-       Twiggy Web App
-             |
-             v
-        Genie AI Agent
-             |
-             v
-         MCP Client
-             |
-             v
-       Twiggy MCP Server
+                  USERS
+                    |
+          +---------+---------+
+          |                   |
+          v                   v
+     WEB APPLICATION     EXTERNAL AI CLIENTS
+          |              Claude / ChatGPT /
+          |              Gemini / Cursor
+          v                   |
+       REST API                | Bearer Token
+          |                   v
+          v              MCP SERVER
+      GENIE AGENT              |
+          |                   |
+          v                   |
+       MCP CLIENT              |
+          |                   |
+          +---------+---------+
+                    |
+                    v
+             COMMERCE SERVICE
+                    |
+          +---------+----------+
+          |         |          |
+          v         v          v
+       Search     Cart       Orders
+          |         |          |
+          +---------+----------+
+                    |
+                    v
+                  SQLite
 ```
 
----
+Genie acts as an MCP client, while external assistants connect directly to the MCP server. Both use the same commerce tools and business rules.
+
+
 
 ## 🛠️ Tech Stack
 
