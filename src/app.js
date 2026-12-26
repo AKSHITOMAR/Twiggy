@@ -29,20 +29,32 @@ export function createApp() {
   app.use('/api/genie', genieRouter());
   app.use('/api', apiRouter());
   app.use(express.static(path.join(config.root, 'public'), { extensions: ['html'] }));
+  // On Vercel, public/ is served by the CDN and isn't visible to this function,
+  // so send a bare "/" to the static page. Locally express.static answers first.
+  app.get('/', (req, res) => res.redirect('/index.html'));
   return app;
 }
 
-// Serverless entry point (Vercel loads this file and calls its default export
-// per request). Local runs and Docker use src/index.js instead, which calls
-// createApp() and app.listen() directly, so this is never used there.
+// Serverless entry point for Vercel
 let serverlessApp;
+
 export default function handler(req, res) {
   if (!serverlessApp) {
     serverlessApp = createApp();
-    if (process.env.DEMO_USERS !== '0') ensureDemoUsers();
+
+    if (process.env.DEMO_USERS !== '0') {
+      ensureDemoUsers();
+    }
+
     startSimulator();
   }
-  // A paused instance runs no timers, so move any due orders along on each request.
-  try { advanceOrders(); } catch (e) { console.error('[simulator]', e); }
+
+  // Advance due orders whenever a request reaches this instance.
+  try {
+    advanceOrders();
+  } catch (e) {
+    console.error('[simulator]', e);
+  }
+
   return serverlessApp(req, res);
 }
